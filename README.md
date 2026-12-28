@@ -11,7 +11,7 @@ Educational Arduino firmware for comparing vibration indices from two accelerome
 Two I2C accelerometers are selected through a multiplexer and compared using the firmware's derived index. No calibrated earthquake magnitude is calculated.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["MPU6050 channel A"]:::input
     B["MPU6050 channel B"]:::input
     C["I2C multiplexer"]:::logic
